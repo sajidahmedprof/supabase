@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&family=VT323&display=swap');
+
+/* Home Page & Smoothies Grid */
+.page.home {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.smoothies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+/* Individual Smoothie Card */
+.smoothie-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  position: relative;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.smoothie-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+  color: var(--primary);
+}
+
+.smoothie-card p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #555;
+  line-height: 1.5;
+}
+
+.smoothie-card .rating {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 6px;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.9em;
+}
+:root {
+  --primary: #12bca2;
+  --secondary: #6d15df;
+}
+h1,h2,h3 {
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  color: #333;
+  font-family: 'Poppins';
+  background: #f2f2f2;
+}
+nav {
+  background: var(--primary);
+  padding: 10px 20px;
+  text-align: center;
+}
+nav a {
+  color: #f2f2f2;
+  margin: 10px;
+  display: inline-block;
+}
+nav h1 {
+  color: #fff;
+}
+.page {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+}
+/* forms */
+form {
+  background: #fff;
+  padding: 20px;
+  margin:0 auto;
+  max-width: 480px;
+  border-radius: 6px;
+}
+form input,
+form textarea {
+  padding: 6px;
+  border: 1px solid #ccc;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 10px 0 20px 0;
+}
+form button {
+  background: var(--primary);
+  color: #fff;
+  border: 0;
+  font-family: 'Poppins';
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.smoothie-card .button {
+
+  text-align: right;
+}
+.smoothie-card i{
+  color: #bbb;
+  font-size: 1.2em;
+  margin-left: 10px;
+  padding: 6px;
+  background: #eee;
+  border-radius: 50%;
+  cursor: pointer;
+}
